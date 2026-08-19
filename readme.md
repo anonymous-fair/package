@@ -1,7 +1,25 @@
-This folder contains the replication package of work - **FairLearner: Enhancing Fairness-Performance Trade-off via Biased Label Correction and Counterfactual Decision Refinement in Machine Learning Software**. 
+# FairLearner
 
-Code and Replication package - https://drive.google.com/drive/folders/1KFxGWAg9Yp25EOpKMM6ABpNIu2wM1rCR 
-- Please download it and run the ' .py' available there.  
+This repository contains the replication package for the work:
+
+**FairLearner: Enhancing Fairness–Performance Trade-off via Biased Label Correction and Counterfactual Decision Refinement in Machine Learning Software**
+
+## Replication Package
+
+The complete code and replication package are available at:
+
+[Download Code and Replication Package](https://drive.google.com/drive/folders/1KFxGWAg9Yp25EOpKMM6ABpNIu2wM1rCR)
+
+## Running the Experiments
+
+1. Download the replication package from the link above.
+2. Navigate to the desired experiment folder.
+3. Run the `main.py` script available in each folder.
+
+The `main.py` script automatically executes the experiment across all **13 prediction tasks** used in the study.
+
+```bash
+python main.py
 
 # Tables and References
 
