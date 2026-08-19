@@ -37,14 +37,6 @@ Run the `main.py` script:
 python main.py
 
 
-## About the Datasets and Metrics
-
-### Datasets
-
-The evaluation of FairLearner is conducted on **9 publicly available datasets** covering diverse application domains, including criminal justice, finance, healthcare, education, income prediction, and banking. These datasets contain different types of protected attributes, including **sex, race, and age**, enabling evaluation of FairLearner across a diverse range of fairness-sensitive prediction tasks.
-
-The study considers **13 prediction tasks** by pairing datasets with different protected attributes. For example, COMPAS is evaluated using both sex and race as protected attributes, while Adult is evaluated using sex and race. The complete list of datasets and their characteristics is provided in [Table 1](#table-1-overview-of-the-datasets-utilized-in-this-study).
-
 ### Evaluation Metrics
 
 FairLearner is evaluated using both **fairness** and **predictive performance** metrics.
@@ -71,4 +63,4 @@ Four commonly used predictive performance metrics are considered:
 
 For all predictive performance metrics, **higher values indicate better performance**.
 
-The complete definitions and formulas of the fairness and predictive performance metrics are provided in [Table 2](#table-2-fairness-and-performance-metrics-used-in-this-study).
+
