@@ -29,8 +29,7 @@ Code and Replication package - https://drive.google.com/drive/folders/1KFxGWAg9Y
 | **Average Odds Difference (AOD)** | Average disparity in TPR and FPR between unprivileged (U) and privileged (P) groups.<br>AOD = ½[(TPR<sub>U</sub> − TPR<sub>P</sub>) + (FPR<sub>U</sub> − FPR<sub>P</sub>)] | 0 | **Recall** | TP / (TP + FN) | 1 |
 | **Equal Opportunity Difference (EOD)** | Difference in TPR between unprivileged and privileged groups.<br>EOD = TPR<sub>U</sub> − TPR<sub>P</sub> | 0 | **Accuracy** | (TP + TN) / (TP + TN + FP + FN) | 1 |
 | **Statistical Parity Difference (SPD)** | Difference in probability of favorable outcome between groups.<br>SPD = P(Ŷ = 1 \| a = 0) − P(Ŷ = 1 \| a = 1) | 0 | **Precision** | TP / (TP + FP) | 1 |
-| **Disparate Impact (DI)** | Ratio of favorable outcome probabilities between groups.<br>DI = P(Ŷ = 1 \| a = 0) / P(Ŷ = 1 \| a = 1) | 1 | **F1 Score** | 2 × (Precision × Recall) / (Precision + Recall) | 1 |
-| **Flip Rate (FR)** | Proportion of instances where prediction changes when the protected attribute is flipped.<br>FR = P(Ŷ<sub>[PA=0]</sub> ≠ Ŷ<sub>[PA=1]</sub>) | 0 | — | — | — |
+| **Flip Rate (FR)** | Proportion of instances where prediction changes when the protected attribute is flipped.<br>FR = P(Ŷ<sub>[PA=0]</sub> ≠ Ŷ<sub>[PA=1]</sub>) | 2 × (Precision × Recall) / (Precision + Recall) | 1 |
 
 ---
 
