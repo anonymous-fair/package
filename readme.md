@@ -1,7 +1,6 @@
-This folder contains the replication package of work - FairLearner: Enhancing Fairness-Performance Trade-off via Biased Label Correction and Counterfactual Decision Refinement in Machine Learning Software. 
+This folder contains the replication package of work - **FairLearner: Enhancing Fairness-Performance Trade-off via Biased Label Correction and Counterfactual Decision Refinement in Machine Learning Software**. 
 
 Code and Replication package - https://drive.google.com/drive/folders/1KFxGWAg9Yp25EOpKMM6ABpNIu2wM1rCR 
-
 - Please download it and run the ' .py' available there.  
 
 # Tables and References
@@ -15,10 +14,9 @@ Code and Replication package - https://drive.google.com/drive/folders/1KFxGWAg9Y
 | German [3] | Personal details utilized to assess whether a person qualifies for good or bad credit. | Sex | 1,000 | 7 |
 | Heart [4] | Medical records from the Cleveland Database used to predict the likelihood of heart disease. | Age | 297 | 14 |
 | Student [5] | Student academic records used to predict the likelihood of achieving high grades. | Sex | 1,044 | 25 |
-| Bank [6] | Portuguese bank marketing data used to predict client term deposit subscription. | Age | 11,162 | 11 |
-| Default [7] | Financial records of Taiwanese customers used to predict the risk of payment default. | Sex | 30,000 | 24 |
-| MEPS15 [8] | Survey records from a 2015 U.S. study collecting information about households and associated healthcare providers. | Race | 15,830 | 139 |
-| MEPS16 [8] | Survey records from a 2016 U.S. study collecting information about households and associated healthcare providers. | Race | 15,675 | 139 |
+| Default [6] | Financial records of Taiwanese customers used to predict the risk of payment default. | Sex | 30,000 | 24 |
+| MEPS15 [7] | Survey records from a 2015 U.S. study collecting information about households and associated healthcare providers. | Race | 15,830 | 139 |
+| MEPS16 [7] | Survey records from a 2016 U.S. study collecting information about households and associated healthcare providers. | Race | 15,675 | 139 |
 
 ---
 
@@ -53,11 +51,8 @@ https://archive.ics.uci.edu/ml/datasets/Heart+Disease
 [5] **UCI Student Performance Dataset**, 2014.  
 https://archive.ics.uci.edu/ml/datasets/Student+Performance
 
-[6] **Bank Marketing (UCI / Kaggle)**, 2017.  
-https://www.kaggle.com/c/bank-marketing-uci
-
-[7] **UCI Default of Credit Card Clients Dataset**, 2016.  
+[6] **UCI Default of Credit Card Clients Dataset**, 2016.  
 https://archive.ics.uci.edu/ml/datasets/default+of+credit+card+clients
 
-[8] **Medical Expenditure Panel Survey (MEPS)**, 2015–2016.  
+[7] **Medical Expenditure Panel Survey (MEPS)**, 2015–2016.  
 https://meps.ahrq.gov/mepsweb/
