@@ -1,75 +1,38 @@
 # FairLearner
 
-This repository contains the replication package for the work:
+This repository provides the replication package for the research paper:
 
-**FairLearner: Enhancing Fairness–Performance Trade-off via Biased Label Correction and Counterfactual Decision Refinement in Machine Learning Software**
+> **FairLearner: Enhancing Fairness–Performance Trade-off via Biased Label Correction and Counterfactual Decision Refinement in Machine Learning Software**
+
+FairLearner is a hybrid bias mitigation approach that combines **pre-processing** and **post-processing** techniques to mitigate bias in machine learning (ML) software. The pre-processing stage identifies and corrects potentially biased labels in the training data, while the post-processing stage refines model predictions using counterfactual reasoning and a confidence-based ensemble strategy.
+
+The replication package contains the source code and resources required to reproduce the experiments and results reported in the paper.
+
+---
 
 ## Replication Package
 
-The complete code and replication package are available at:
+The complete replication package, including the experimental code, is available at:
 
-[Download Code and Replication Package](https://drive.google.com/drive/folders/1KFxGWAg9Yp25EOpKMM6ABpNIu2wM1rCR)
+**[Download the FairLearner Replication Package](https://drive.google.com/drive/folders/1KFxGWAg9Yp25EOpKMM6ABpNIu2wM1rCR)**
+
+The package is organized into experiment-specific folders. Each folder contains a `main.py` script that executes the corresponding experiment.
+
+---
 
 ## Running the Experiments
 
-1. Download the replication package from the link above.
-2. Navigate to the desired experiment folder.
-3. Run the `main.py` script available in each folder.
+### Step 1: Download the Package
 
-The `main.py` script automatically executes the experiment across all **13 prediction tasks** used in the study.
+Download the complete replication package using the link above and extract the contents locally.
+
+### Step 2: Navigate to an Experiment Folder
+
+Each experiment is organized in a separate folder. Navigate to the folder corresponding to the experiment you want to reproduce.
+
+### Step 3: Run the Experiment
+
+Run the `main.py` script:
 
 ```bash
 python main.py
-
-# Tables and References
-
-## Table 1: Overview of the Datasets Utilized in This Study
-
-| Dataset | Description | PA | Size | # Features |
-|---|---|---|---:|---:|
-| Adult [1] | U.S. 1994 Census dataset used for predicting individual income. | Sex, Race | 48,842 | 8 |
-| COMPAS [2] | Defendants' criminal records used to predict the likelihood of future offenses. | Sex, Race | 7,214 | 6 |
-| German [3] | Personal details utilized to assess whether a person qualifies for good or bad credit. | Sex | 1,000 | 7 |
-| Heart [4] | Medical records from the Cleveland Database used to predict the likelihood of heart disease. | Age | 297 | 14 |
-| Student [5] | Student academic records used to predict the likelihood of achieving high grades. | Sex | 1,044 | 25 |
-| Default [6] | Financial records of Taiwanese customers used to predict the risk of payment default. | Sex | 30,000 | 24 |
-| MEPS15 [7] | Survey records from a 2015 U.S. study collecting information about households and associated healthcare providers. | Race | 15,830 | 139 |
-| MEPS16 [7] | Survey records from a 2016 U.S. study collecting information about households and associated healthcare providers. | Race | 15,675 | 139 |
-
----
-
-## Table 2: Fairness and Performance Metrics Used in This Study
-
-**Note:** FPR = FP / (TN + FP), and TPR = TP / (TP + FN).
-
-| Fairness Metric | Definition | Ideal Value | Performance Metric | Definition | Ideal Value |
-|---|---|---:|---|---|---:|
-| **Average Odds Difference (AOD)** | Average disparity in TPR and FPR between unprivileged (U) and privileged (P) groups.<br>AOD = ½[(TPR<sub>U</sub> − TPR<sub>P</sub>) + (FPR<sub>U</sub> − FPR<sub>P</sub>)] | 0 | **Recall** | TP / (TP + FN) | 1 |
-| **Equal Opportunity Difference (EOD)** | Difference in TPR between unprivileged and privileged groups.<br>EOD = TPR<sub>U</sub> − TPR<sub>P</sub> | 0 | **Accuracy** | (TP + TN) / (TP + TN + FP + FN) | 1 |
-| **Statistical Parity Difference (SPD)** | Difference in probability of favorable outcome between groups.<br>SPD = P(Ŷ = 1 \| a = 0) − P(Ŷ = 1 \| a = 1) | 0 | **Precision** | TP / (TP + FP) | 1 |
-| **Flip Rate (FR)** | Proportion of instances where prediction changes when the protected attribute is flipped.<br>FR = P(Ŷ<sub>[PA=0]</sub> ≠ Ŷ<sub>[PA=1]</sub>) | 2 × (Precision × Recall) / (Precision + Recall) | 1 |
-
----
-
-# References
-
-[1] **UCI Adult Dataset**, 1994.  
-http://mlr.cs.umass.edu/ml/datasets/Adult
-
-[2] **COMPAS Analysis (ProPublica)**, 2015.  
-https://github.com/propublica/compas-analysis
-
-[3] **UCI Statlog (German Credit Data)**, 2000.  
-https://archive.ics.uci.edu/ml/datasets/Statlog+(German+Credit+Data)
-
-[4] **UCI Heart Disease Dataset**, 2001.  
-https://archive.ics.uci.edu/ml/datasets/Heart+Disease
-
-[5] **UCI Student Performance Dataset**, 2014.  
-https://archive.ics.uci.edu/ml/datasets/Student+Performance
-
-[6] **UCI Default of Credit Card Clients Dataset**, 2016.  
-https://archive.ics.uci.edu/ml/datasets/default+of+credit+card+clients
-
-[7] **Medical Expenditure Panel Survey (MEPS)**, 2015–2016.  
-https://meps.ahrq.gov/mepsweb/
